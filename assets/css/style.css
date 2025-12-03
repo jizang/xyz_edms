@@ -1,0 +1,23 @@
+:root {
+    --primary: #0d6efd;
+    --nav-bg: #f8f9fa;
+    --nav-text: #212529;
+}
+
+/* 定義 10 種主題 */
+body.theme-0 { --primary: #0d6efd; --nav-bg: #e7f1ff; } /* 經典藍 */
+body.theme-1 { --primary: #198754; --nav-bg: #d1e7dd; } /* 森林綠 */
+body.theme-2 { --primary: #dc3545; --nav-bg: #f8d7da; } /* 熱情紅 */
+body.theme-3 { --primary: #ffc107; --nav-bg: #fff3cd; --nav-text: #000; } /* 陽光黃 */
+body.theme-4 { --primary: #0dcaf0; --nav-bg: #cff4fc; } /* 天空青 */
+body.theme-5 { --primary: #6f42c1; --nav-bg: #e2d9f3; } /* 優雅紫 */
+body.theme-6 { --primary: #fd7e14; --nav-bg: #ffe8cc; } /* 活力橘 */
+body.theme-7 { --primary: #e83e8c; --nav-bg: #fcc2d7; } /* 浪漫粉 */
+body.theme-8 { --primary: #6c757d; --nav-bg: #e2e3e5; } /* 冷靜灰 */
+body.theme-9 { --primary: #212529; --nav-bg: #343a40; --nav-text: #fff; } /* 暗夜黑 */
+
+/* 應用變數 */
+.navbar { background-color: var(--nav-bg) !important; }
+.navbar-brand, .nav-link { color: var(--nav-text) !important; }
+.btn-primary { background-color: var(--primary); border-color: var(--primary); }
+.text-primary { color: var(--primary) !important; }

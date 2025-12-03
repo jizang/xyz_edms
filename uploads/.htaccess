@@ -1,0 +1,8 @@
+# uploads/.htaccess
+# 禁止在此目錄執行 PHP 引擎
+<FilesMatch "\.(php|php5|phtml)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+# 或者直接關閉 PHP 引擎 (視伺服器設定而定)
+php_flag engine off

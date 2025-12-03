@@ -1,0 +1,27 @@
+/edms/
+├── actions/            (後端處理邏輯)
+│   ├── delete_file.php
+│   ├── download.php
+│   ├── login_act.php
+│   ├── update_note.php
+│   ├── update_settings.php
+│   └── upload_file.php
+├── assets/             (靜態資源)
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── logo/           (存放 Logo)
+├── config/             (設定檔)
+│   └── db.php
+├── core/               (核心函數)
+│   └── functions.php
+├── uploads/            (檔案上傳區 - 請設權限 777)
+├── views/              (共用視圖)
+│   ├── header.php
+│   └── footer.php
+├── dashboard.php       (主控台)
+├── index.php           (登入頁)
+├── logout.php          (登出)
+├── settings.php        (設定頁)
+└── edms.sql            (資料庫腳本)
